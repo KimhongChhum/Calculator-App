@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #000;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 30px;
+    font-size: 24px;
+    text-align: center;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+
+.calculator {
+    background: #000;
+    border-radius: 20px;
+    padding: 20px;
+    width: 320px;
+    max-width: 100%;
+}
+
+.display {
+    width: 100%;
+    padding: 30px 20px;
+    font-size: 56px;
+    text-align: right;
+    border: none;
+    background: transparent;
+    color: white;
+    font-weight: 300;
+    margin-bottom: 30px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.display::placeholder {
+    color: white;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    padding: 22px;
+    font-size: 28px;
+    font-weight: 400;
+    border: none;
+    border-radius: 50%;
+    background: #333333;
+    color: white;
+    cursor: pointer;
+    transition: all 0.1s;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.btn:hover {
+    background: #555555;
+}
+
+.btn:active {
+    background: #1a1a1a;
+    transform: scale(0.95);
+}
+
+.btn.operator {
+    background: #ff9500;
+}
+
+.btn.operator:hover {
+    background: #ffaa1a;
+}
+
+.btn.operator:active {
+    background: #e68900;
+    transform: scale(0.95);
+}
+
+.btn.clear {
+    background: #a6a6a6;
+    color: #000;
+}
+
+.btn.clear:hover {
+    background: #b8b8b8;
+}
+
+.btn.clear:active {
+    background: #949494;
+    transform: scale(0.95);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .calculator {
+        padding: 15px;
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .display {
+        font-size: 48px;
+        padding: 25px 15px;
+        margin-bottom: 20px;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    .btn {
+        padding: 20px;
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 360px) {
+    .btn {
+        padding: 18px;
+        font-size: 22px;
+    }
+
+    .display {
+        font-size: 40px;
+        padding: 20px 12px;
+    }
+}
